@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Poland187 ☕
 
-<!--
-**Poland187/Poland187** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · learning Malay
 
-Here are some ideas to get you started:
+> Systems programmer | Python & SQL. Exploring distributed systems. Into digital art and street photography.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- `Java`
+- `JavaScript & React`
+- `Perl`
+- `Go & Docker`
+- `C`
+- `PHP`
+
+### Languages
+
+- Conversational Finnish
+
+### Quick intro
+
+- 📍 Based in Sheffield
+- 🌱 Learning German and Korean
+
+### On my radar
+
+- developer tooling
+- databases
+
+_Thanks for reading — feel free to look around._
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
